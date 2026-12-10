@@ -1,0 +1,364 @@
+{
+ "beam": {
+  "hold:20": {
+   "288": 1,
+   "368": 1
+  },
+  "none": {
+   "288": 1,
+   "368": 1
+  }
+ },
+ "lstm64": {
+  "hold:20": {
+   "288": 1,
+   "368": 1
+  },
+  "none": {
+   "288": 1,
+   "368": 1
+  }
+ },
+ "qoe": {
+  "hold:20": {
+   "288": 1,
+   "368": 1
+  },
+  "none": {
+   "288": 1,
+   "368": 1
+  }
+ },
+ "_K": {
+  "hold:20": {
+   "288": 1,
+   "368": 1
+  },
+  "none": {
+   "288": 1,
+   "368": 1
+  }
+ },
+ "_meta": {
+  "key": "req_per_period",
+  "c": 16,
+  "kind": "tab_Corun（原文判準，DDDSUUDDDD）",
+  "seg": "tune",
+  "zero_as_one": true,
+  "columns": {
+   "hold:20/288": {
+    "col": "hold:20",
+    "cbatch": "288",
+    "c": 16,
+    "trace": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+    "K": 0,
+    "no_w": true,
+    "K_at_bound": false,
+    "C": {
+     "beam": 1,
+     "lstm64": 1,
+     "qoe": 1
+    },
+    "C_at_bound": {
+     "beam": null,
+     "lstm64": null,
+     "qoe": null
+    },
+    "bound": 3,
+    "solo_infer_mean_ms": 52.42591094970703,
+    "solo_ms_per_step_noinf": {
+     "beam": 41.686553259690605,
+     "lstm64": 1.4364901191528587,
+     "qoe": 3.133691222000142
+    },
+    "criterion": "原文 Alg. 1 line 7：推論 mean(K)−solo > K·solo（solo＝K=0 只有推論）；訓練 step(K)−solo_m > K·solo_m（solo_m＝該模型 1 個、無推論）；OOM／JOBMISSING 不過",
+    "bound_rule": "K ≤ M＝3（Alg. 1 line 2、9）",
+    "stepping": "K 每次＋1，每個 K 測 C(3,K) 個組合",
+    "mode": "col",
+    "missing": [],
+    "used": [
+     "SP2_CB_hold20_c16_s288_solo",
+     "SP2_CB_hold20_c16_s288_beam1"
+    ],
+    "probes_new": 5,
+    "built": "2026-12-01 13:09:05",
+    "builder": "corunbuild_sp_tdd2 1.0 (12-01 P159 只用 stream；由 corunbuild_tdd2 1.0；邏輯＝corunbuild_orig_v2 1.0 (11-30))",
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "probe_s": 60.0,
+    "note": "P118／P124 判準的表＝tab_Corun_c16.json（本文延伸判準），未動",
+    "mps_priority": {
+     "phy": 0,
+     "infer": 0,
+     "train": 0
+    },
+    "stream_priority": {
+     "phy": -5,
+     "infer": -2,
+     "train": 0
+    },
+    "prio_scheme": "stream_only_P159",
+    "tdd": "DDDSUUDDDD",
+    "trace_tdd2_checked": true,
+    "probe_script": "tabprobe_sp_tdd2.sh",
+    "noinf_script": "tabprobe_noinf_sp_tdd2.sh",
+    "name_prefix": "SP2_CB",
+    "noinf_log": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_noinf_probes.jsonl",
+    "files_checked": [
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_noinf_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/inf/tab_const_c16_s288.npz",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/w_v2_sp.py",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/hp/bin/ldpc_slot_hp",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/hz/madrid_1201b/sched_tune_median_main_c16_h20.txt"
+    ],
+    "algorithm_from": "corunbuild_orig_v2.py（build／judge_orig／Pr 同一份程式碼，本檔只換時間軸輸入）",
+    "n_verify": 1
+   },
+   "hold:20/368": {
+    "col": "hold:20",
+    "cbatch": "368",
+    "c": 16,
+    "trace": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+    "K": 0,
+    "no_w": true,
+    "K_at_bound": false,
+    "C": {
+     "beam": 1,
+     "lstm64": 1,
+     "qoe": 1
+    },
+    "C_at_bound": {
+     "beam": null,
+     "lstm64": null,
+     "qoe": null
+    },
+    "bound": 3,
+    "solo_infer_mean_ms": 66.1225357055664,
+    "solo_ms_per_step_noinf": {
+     "beam": 41.686553259690605,
+     "lstm64": 1.4364901191528587,
+     "qoe": 3.133691222000142
+    },
+    "criterion": "原文 Alg. 1 line 7：推論 mean(K)−solo > K·solo（solo＝K=0 只有推論）；訓練 step(K)−solo_m > K·solo_m（solo_m＝該模型 1 個、無推論）；OOM／JOBMISSING 不過",
+    "bound_rule": "K ≤ M＝3（Alg. 1 line 2、9）",
+    "stepping": "K 每次＋1，每個 K 測 C(3,K) 個組合",
+    "mode": "col",
+    "missing": [],
+    "used": [
+     "SP2_CB_hold20_c16_s368_solo",
+     "SP2_CBN_hold20_c16_beam1",
+     "SP2_CBN_hold20_c16_lstm641",
+     "SP2_CBN_hold20_c16_qoe1",
+     "SP2_CB_hold20_c16_s368_beam1"
+    ],
+    "probes_new": 2,
+    "built": "2026-12-01 13:12:39",
+    "builder": "corunbuild_sp_tdd2 1.0 (12-01 P159 只用 stream；由 corunbuild_tdd2 1.0；邏輯＝corunbuild_orig_v2 1.0 (11-30))",
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "probe_s": 60.0,
+    "note": "P118／P124 判準的表＝tab_Corun_c16.json（本文延伸判準），未動",
+    "mps_priority": {
+     "phy": 0,
+     "infer": 0,
+     "train": 0
+    },
+    "stream_priority": {
+     "phy": -5,
+     "infer": -2,
+     "train": 0
+    },
+    "prio_scheme": "stream_only_P159",
+    "tdd": "DDDSUUDDDD",
+    "trace_tdd2_checked": true,
+    "probe_script": "tabprobe_sp_tdd2.sh",
+    "noinf_script": "tabprobe_noinf_sp_tdd2.sh",
+    "name_prefix": "SP2_CB",
+    "noinf_log": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_noinf_probes.jsonl",
+    "files_checked": [
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_noinf_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/inf/tab_const_c16_s368.npz",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/w_v2_sp.py",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/hp/bin/ldpc_slot_hp",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/hz/madrid_1201b/sched_tune_median_main_c16_h20.txt"
+    ],
+    "algorithm_from": "corunbuild_orig_v2.py（build／judge_orig／Pr 同一份程式碼，本檔只換時間軸輸入）",
+    "n_verify": 1
+   },
+   "none/288": {
+    "col": "none",
+    "cbatch": "288",
+    "c": 16,
+    "trace": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+    "K": 0,
+    "no_w": true,
+    "K_at_bound": false,
+    "C": {
+     "beam": 1,
+     "lstm64": 1,
+     "qoe": 1
+    },
+    "C_at_bound": {
+     "beam": null,
+     "lstm64": null,
+     "qoe": null
+    },
+    "bound": 3,
+    "solo_infer_mean_ms": 44.60520935058594,
+    "solo_ms_per_step_noinf": {
+     "beam": 35.92307063935404,
+     "lstm64": 1.422942279822278,
+     "qoe": 2.8125668121882925
+    },
+    "criterion": "原文 Alg. 1 line 7：推論 mean(K)−solo > K·solo（solo＝K=0 只有推論）；訓練 step(K)−solo_m > K·solo_m（solo_m＝該模型 1 個、無推論）；OOM／JOBMISSING 不過",
+    "bound_rule": "K ≤ M＝3（Alg. 1 line 2、9）",
+    "stepping": "K 每次＋1，每個 K 測 C(3,K) 個組合",
+    "mode": "col",
+    "missing": [],
+    "used": [
+     "SP2_CB_none_c16_s288_solo",
+     "SP2_CB_none_c16_s288_beam1"
+    ],
+    "probes_new": 5,
+    "built": "2026-12-01 13:21:28",
+    "builder": "corunbuild_sp_tdd2 1.0 (12-01 P159 只用 stream；由 corunbuild_tdd2 1.0；邏輯＝corunbuild_orig_v2 1.0 (11-30))",
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "probe_s": 60.0,
+    "note": "P118／P124 判準的表＝tab_Corun_c16.json（本文延伸判準），未動",
+    "mps_priority": {
+     "phy": 0,
+     "infer": 0,
+     "train": 0
+    },
+    "stream_priority": {
+     "phy": -5,
+     "infer": -2,
+     "train": 0
+    },
+    "prio_scheme": "stream_only_P159",
+    "tdd": "DDDSUUDDDD",
+    "trace_tdd2_checked": true,
+    "probe_script": "tabprobe_sp_tdd2.sh",
+    "noinf_script": "tabprobe_noinf_sp_tdd2.sh",
+    "name_prefix": "SP2_CB",
+    "noinf_log": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_noinf_probes.jsonl",
+    "files_checked": [
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_noinf_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/inf/tab_const_c16_s288.npz",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/w_v2_sp.py",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/hp/bin/ldpc_slot_hp"
+    ],
+    "algorithm_from": "corunbuild_orig_v2.py（build／judge_orig／Pr 同一份程式碼，本檔只換時間軸輸入）",
+    "n_verify": 1
+   },
+   "none/368": {
+    "col": "none",
+    "cbatch": "368",
+    "c": 16,
+    "trace": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+    "K": 0,
+    "no_w": true,
+    "K_at_bound": false,
+    "C": {
+     "beam": 1,
+     "lstm64": 1,
+     "qoe": 1
+    },
+    "C_at_bound": {
+     "beam": null,
+     "lstm64": null,
+     "qoe": null
+    },
+    "bound": 3,
+    "solo_infer_mean_ms": 56.075035095214844,
+    "solo_ms_per_step_noinf": {
+     "beam": 35.92307063935404,
+     "lstm64": 1.422942279822278,
+     "qoe": 2.8125668121882925
+    },
+    "criterion": "原文 Alg. 1 line 7：推論 mean(K)−solo > K·solo（solo＝K=0 只有推論）；訓練 step(K)−solo_m > K·solo_m（solo_m＝該模型 1 個、無推論）；OOM／JOBMISSING 不過",
+    "bound_rule": "K ≤ M＝3（Alg. 1 line 2、9）",
+    "stepping": "K 每次＋1，每個 K 測 C(3,K) 個組合",
+    "mode": "col",
+    "missing": [],
+    "used": [
+     "SP2_CB_none_c16_s368_solo",
+     "SP2_CBN_none_c16_beam1",
+     "SP2_CBN_none_c16_lstm641",
+     "SP2_CBN_none_c16_qoe1",
+     "SP2_CB_none_c16_s368_beam1"
+    ],
+    "probes_new": 2,
+    "built": "2026-12-01 13:25:02",
+    "builder": "corunbuild_sp_tdd2 1.0 (12-01 P159 只用 stream；由 corunbuild_tdd2 1.0；邏輯＝corunbuild_orig_v2 1.0 (11-30))",
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "probe_s": 60.0,
+    "note": "P118／P124 判準的表＝tab_Corun_c16.json（本文延伸判準），未動",
+    "mps_priority": {
+     "phy": 0,
+     "infer": 0,
+     "train": 0
+    },
+    "stream_priority": {
+     "phy": -5,
+     "infer": -2,
+     "train": 0
+    },
+    "prio_scheme": "stream_only_P159",
+    "tdd": "DDDSUUDDDD",
+    "trace_tdd2_checked": true,
+    "probe_script": "tabprobe_sp_tdd2.sh",
+    "noinf_script": "tabprobe_noinf_sp_tdd2.sh",
+    "name_prefix": "SP2_CB",
+    "noinf_log": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_noinf_probes.jsonl",
+    "files_checked": [
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_noinf_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tabprobe_sp_tdd2.sh",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/inf/tab_const_c16_s368.npz",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/w_v2_sp.py",
+     "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/hp/bin/ldpc_slot_hp"
+    ],
+    "algorithm_from": "corunbuild_orig_v2.py（build／judge_orig／Pr 同一份程式碼，本檔只換時間軸輸入）",
+    "n_verify": 1
+   }
+  },
+  "parts": [
+   "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_hold20_288.part.json",
+   "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_hold20_368.part.json",
+   "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_none_288.part.json",
+   "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/corun_orig_sp_tdd2_none_368.part.json"
+  ],
+  "merged": "2026-12-01 13:25:02",
+  "builder": "corunbuild_v2 1.4 (11-29 P118＋P119＋P124＋P126)",
+  "criterion": "原文 Alg. 1 line 7（corunbuild_orig_v2.py 檔頭）；K ≤ M＝3",
+  "builder_orig": "corunbuild_orig_v2 1.0 (11-30)",
+  "builder_tdd2": "corunbuild_sp_tdd2 1.0 (12-01 P159 只用 stream；由 corunbuild_tdd2 1.0；邏輯＝corunbuild_orig_v2 1.0 (11-30))",
+  "tdd": "DDDSUUDDDD",
+  "trace": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/madrid_1201b/sched_tune_median_main_c16.txt",
+  "raw_K": {
+   "hold:20/288": 0,
+   "hold:20/368": 0,
+   "none/288": 0,
+   "none/368": 0
+  },
+  "zero_as_one_note": "原文判準下 K＝0 時表值記 1（平台下限 1，corunK＝cap1），照舊表 tab_Corun_orig_c16.json 的做法",
+  "mps_priority": {
+   "phy": 0,
+   "infer": 0,
+   "train": 0
+  },
+  "stream_priority": {
+   "phy": -5,
+   "infer": -2,
+   "train": 0
+  },
+  "prio_scheme": "stream_only_P159",
+  "extension_table": "tab_Corun_c16.json＝P118／P124 判準（本文延伸，舊時間軸）",
+  "old_table": "tab/tab_Corun_orig_c16.json（DDDSU，未動）"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "demand_pct": {
+  "infer": 46.5,
+  "beam": 98.0,
+  "lstm64": 23.6,
+  "qoe": 83.9
+ },
+ "ffu": "infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9",
+ "definition": "單獨在卡上的 nvidia-smi utilization.gpu 平均（utilprobe_fix_v2.sh；◐ 本文換算原文 PAI 的 requested GPU utilization）",
+ "mem": "mem_v2.json est_mb"
+}

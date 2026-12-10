@@ -1,0 +1,59 @@
+# ── 大檔與資料：只放清單（MANIFEST.md），實際資料用捷徑連結指回原位置 ──
+01_資料集/原始流量/*
+!01_資料集/原始流量/README.md
+!01_資料集/原始流量/MANIFEST.md
+!01_資料集/原始流量/原始資料夾_README.md
+01_資料集/改後資料集/*
+!01_資料集/改後資料集/README.md
+!01_資料集/改後資料集/MANIFEST.md
+05_實驗紀錄/log/*
+!05_實驗紀錄/log/MANIFEST.md
+!05_實驗紀錄/log/README.md
+!05_實驗紀錄/log/摘要/
+
+# 資料與模型格式
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.mat
+*.zip
+*.tar
+*.tar.gz
+*.whl
+
+# 論文 PDF（版權，不進版控；原路徑寫在 03_論文搜尋/README.md）
+*.pdf
+
+# 備份與暫存
+*.bak
+*.bak_*
+*.pre*
+*~
+*.swp
+*.tmp
+.~lock.*
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 系統
+.DS_Store
+Thumbs.db
+
+# 機密（以防萬一）
+.env
+*.key
+*credentials*
+
+# 編譯產物
+04_演算法/本文方法/實體層/ldpc_slot_hp
+*.so
+*.o

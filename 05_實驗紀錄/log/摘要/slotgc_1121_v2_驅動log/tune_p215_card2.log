@@ -1,0 +1,7 @@
+2026-12-06 01:00:17 開始 PID 1285652 佇列：wv30:med
+2026-12-06 01:00:17 取得 card2
+2026-12-06 01:00:17 START P215SMK_wv30 run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d30 all MICRO=1 CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-06 01:09:16 煙霧 wv30 通過
+2026-12-06 01:09:16 START P215_med_wv30 run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d30 all MICRO=1 CTLARGS= jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-06 02:13:09 END P215_med_wv30
+2026-12-06 02:13:09 ALLDONE card2

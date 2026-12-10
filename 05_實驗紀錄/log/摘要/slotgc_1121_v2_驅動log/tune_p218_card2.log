@@ -1,0 +1,11 @@
+2026-12-06 02:30:01 開始 PID 1464819 佇列：yyr01:med s1cor:med
+2026-12-06 03:26:32 取得 card2
+2026-12-06 03:26:32 START P218SMK_yyr01 run_v3ec.sh traj:yyr_v3_tune_median_main_c16_lite_d1_e01 all EUHP=0 MICRO=1 CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-06 03:35:30 煙霧 yyr01 通過
+2026-12-06 03:35:30 START P218_med_yyr01 run_v3ec.sh traj:yyr_v3_tune_median_main_c16_lite_d1_e01 all EUHP=0 MICRO=1 CTLARGS= jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-06 04:39:23 END P218_med_yyr01
+2026-12-06 04:39:23 START P218SMK_s1cor run_v3ec.sh traj:st1_tune_median_main_c16_t1 corunK EUHP=0 MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_smoke_p198_T100_D300.json
+2026-12-06 04:48:22 煙霧 s1cor 通過
+2026-12-06 04:48:22 START P218_med_s1cor run_v3ec.sh traj:st1_tune_median_main_c16_t1 corunK EUHP=0 MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-06 05:52:14 END P218_med_s1cor
+2026-12-06 05:52:14 ALLDONE card2

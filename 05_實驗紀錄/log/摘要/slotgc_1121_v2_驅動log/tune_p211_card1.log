@@ -1,0 +1,23 @@
+2026-12-05 13:40:06 開始 PID 642557 佇列：cor:r05 cor:r0625 cor:r075 cor:med gcg:r05 gcg:r0625 gcg:r075 gcg:med
+2026-12-05 13:40:06 取得 card1
+2026-12-05 13:40:06 START P211SMK_cor run_v3ec.sh holdz:20 corunK MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_smoke_p198_T100_D300.json
+2026-12-05 13:49:11 煙霧 cor 通過
+2026-12-05 13:49:11 START P211_r05_cor run_v3ec.sh holdz:20 corunK MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p167_rho0.5_T648.2_D3590_s1.json
+2026-12-05 14:53:09 END P211_r05_cor
+2026-12-05 14:53:09 START P211_r0625_cor run_v3ec.sh holdz:20 corunK MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p167_rho0.625_T518.6_D3590_s1.json
+2026-12-05 15:57:08 END P211_r0625_cor
+2026-12-05 15:57:08 START P211_r075_cor run_v3ec.sh holdz:20 corunK MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p167_rho0.75_T432.1_D3590_s1.json
+2026-12-05 17:01:06 END P211_r075_cor
+2026-12-05 17:01:06 START P211_med_cor run_v3ec.sh holdz:20 corunK MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-05 18:05:05 END P211_med_cor
+2026-12-05 18:05:05 START P211SMK_gcg run_v3ec.sh holdz:20 gpucoloF MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_smoke_p198_T100_D300.json
+2026-12-05 18:14:08 煙霧 gcg 通過
+2026-12-05 18:14:08 START P211_r05_gcg run_v3ec.sh holdz:20 gpucoloF MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_c16_f05_p167_rho0.5_T648.2_D3590_s1.json
+2026-12-05 19:18:06 END P211_r05_gcg
+2026-12-05 19:18:06 START P211_r0625_gcg run_v3ec.sh holdz:20 gpucoloF MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_c16_f05_p167_rho0.625_T518.6_D3590_s1.json
+2026-12-05 20:22:04 END P211_r0625_gcg
+2026-12-05 20:22:04 START P211_r075_gcg run_v3ec.sh holdz:20 gpucoloF MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_c16_f05_p167_rho0.75_T432.1_D3590_s1.json
+2026-12-05 21:26:02 END P211_r075_gcg
+2026-12-05 21:26:02 START P211_med_gcg run_v3ec.sh holdz:20 gpucoloF MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-05 22:30:01 END P211_med_gcg
+2026-12-05 22:30:01 ALLDONE card1

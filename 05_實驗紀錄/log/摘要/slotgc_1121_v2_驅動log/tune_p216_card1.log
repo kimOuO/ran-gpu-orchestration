@@ -1,0 +1,11 @@
+2026-12-06 01:46:18 開始 PID 1371227 佇列：s48:med eu500:med
+2026-12-06 02:13:48 取得 card1
+2026-12-06 02:13:48 START P216SMK_s48 run_v3ec.sh static:48 ours3e EUHP=0 MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-06 02:22:46 煙霧 s48 通過
+2026-12-06 02:22:46 START P216_med_s48 run_v3ec.sh static:48 ours3e EUHP=0 MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-06 03:26:39 END P216_med_s48
+2026-12-06 03:26:39 START P216SMK_eu500 run_v3ec.sh eu:tune_median_main_c16_1201b_b500l05 ours3e EUHP=1 MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-06 03:35:37 煙霧 eu500 通過
+2026-12-06 03:35:37 START P216_med_eu500 run_v3ec.sh eu:tune_median_main_c16_1201b_b500l05 ours3e EUHP=1 MICRO=1 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-06 04:39:30 END P216_med_eu500
+2026-12-06 04:39:30 ALLDONE card1

@@ -1,0 +1,114 @@
+2026-12-06 05:54:09 開始 PID 1782999 輪數 33
+2026-12-06 05:54:09 取得 card2
+2026-12-06 05:54:09 START E217SMK_bB_wvo run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-06 06:03:11 煙霧 wvo bB 通過
+2026-12-06 06:03:11 START E217_bB_r05_wvo_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-06 07:07:07 END E217_bB_r05_wvo_s2
+2026-12-06 07:07:07 START E217_bB_r0625_wvo_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.625_T518.6_D3590_s2.json
+2026-12-06 08:11:03 END E217_bB_r0625_wvo_s2
+2026-12-06 08:11:03 START E217_bB_r075_wvo_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.75_T432.1_D3590_s2.json
+2026-12-06 09:14:59 END E217_bB_r075_wvo_s2
+2026-12-06 09:14:59 START E217_bB_r1_wvo_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-06 10:18:54 END E217_bB_r1_wvo_s2
+2026-12-06 10:18:54 START E217SMK_m2_wvo run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-06 10:27:56 煙霧 wvo m2 通過
+2026-12-06 10:27:56 START E217_m2_r05_wvo_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-06 11:31:51 END E217_m2_r05_wvo_s2
+2026-12-06 11:31:51 START E217_m2_r0625_wvo_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.625_T518.6_D3590_s2.json
+2026-12-06 12:35:47 END E217_m2_r0625_wvo_s2
+2026-12-06 12:35:47 START E217_m2_r075_wvo_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.75_T432.1_D3590_s2.json
+2026-12-06 13:39:43 END E217_m2_r075_wvo_s2
+2026-12-06 13:39:43 START E217_m2_r1_wvo_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-06 14:43:38 END E217_m2_r1_wvo_s2
+2026-12-06 14:43:38 START E217SMK_bB_wv60 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-06 14:52:37 煙霧 wv60 bB 通過
+2026-12-06 14:52:37 START E217_bB_r05_wv60_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-06 15:56:29 END E217_bB_r05_wv60_s2
+2026-12-06 15:56:29 START E217_bB_r0625_wv60_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.625_T518.6_D3590_s2.json
+2026-12-06 17:00:22 END E217_bB_r0625_wv60_s2
+2026-12-06 17:00:22 START E217_bB_r075_wv60_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.75_T432.1_D3590_s2.json
+2026-12-06 18:04:15 END E217_bB_r075_wv60_s2
+2026-12-06 18:04:15 START E217_bB_r1_wv60_s2 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-06 19:08:08 END E217_bB_r1_wv60_s2
+2026-12-06 19:08:08 START E217SMK_m2_wv60 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-06 19:17:06 煙霧 wv60 m2 通過
+2026-12-06 19:17:06 START E217_m2_r05_wv60_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-06 20:20:58 END E217_m2_r05_wv60_s2
+2026-12-06 20:20:58 START E217_m2_r0625_wv60_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.625_T518.6_D3590_s2.json
+2026-12-06 21:24:50 END E217_m2_r0625_wv60_s2
+2026-12-06 21:24:50 START E217_m2_r075_wv60_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.75_T432.1_D3590_s2.json
+2026-12-06 22:28:43 END E217_m2_r075_wv60_s2
+2026-12-06 22:28:43 START E217_m2_r1_wv60_s2 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d60 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-06 23:32:36 END E217_m2_r1_wv60_s2
+2026-12-06 23:32:36 START E217SMK_bB_yyro run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-06 23:41:34 煙霧 yyro bB 通過
+2026-12-06 23:41:34 START E217_bB_r075_yyro_s2 run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.75_T432.1_D3590_s2.json
+2026-12-07 00:45:26 END E217_bB_r075_yyro_s2
+2026-12-07 00:45:26 START E217_bB_r1_yyro_s2 run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-07 01:49:19 END E217_bB_r1_yyro_s2
+2026-12-07 01:49:19 START E217SMK_m2_yyro run_v3ec.sh traj:yyr_v3_eval_median2_main_c16_1203e_lite_d1_e005 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-07 01:58:17 煙霧 yyro m2 通過
+2026-12-07 01:58:17 START E217_m2_r075_yyro_s2 run_v3ec.sh traj:yyr_v3_eval_median2_main_c16_1203e_lite_d1_e005 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.75_T432.1_D3590_s2.json
+2026-12-07 03:02:09 END E217_m2_r075_yyro_s2
+2026-12-07 03:02:09 START E217_m2_r1_yyro_s2 run_v3ec.sh traj:yyr_v3_eval_median2_main_c16_1203e_lite_d1_e005 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-07 04:06:01 END E217_m2_r1_yyro_s2
+2026-12-07 04:06:01 START E217SMK_bB_yyr run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-07 04:15:00 煙霧 yyr bB 通過
+2026-12-07 04:15:00 START E217_bB_r1_yyr_s2 run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-07 05:18:52 END E217_bB_r1_yyr_s2
+2026-12-07 05:18:52 START E217SMK_m2_yyr run_v3ec.sh traj:yyr_v3_eval_median2_main_c16_1203e_lite_d1_e005 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-07 05:27:50 煙霧 yyr m2 通過
+2026-12-07 05:27:50 START E217_m2_r1_yyr_s2 run_v3ec.sh traj:yyr_v3_eval_median2_main_c16_1203e_lite_d1_e005 all MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho1_T324.1_D3590_s2.json
+2026-12-07 06:31:42 END E217_m2_r1_yyr_s2
+2026-12-07 06:31:42 START E217_bB_r1_wvo_sync run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_sync.json
+2026-12-07 07:35:37 END E217_bB_r1_wvo_sync
+2026-12-07 07:35:37 START E217_m2_r1_wvo_sync run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_sync.json
+2026-12-07 08:39:30 END E217_m2_r1_wvo_sync
+2026-12-07 08:39:30 START E217SMK_m2_gcg run_v3ec.sh holdz:20 gpucoloF MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_smoke_p198_T100_D300.json
+2026-12-07 08:48:34 煙霧 gcg m2 通過
+2026-12-07 08:48:34 START E217_m2_r1_gcg_sync run_v3ec.sh holdz:20 gpucoloF MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_c16_f05_p217_rho1_T324.1_D3590_sync.json
+2026-12-07 09:52:32 END E217_m2_r1_gcg_sync
+2026-12-07 09:52:32 START E217_bB_r0625_wvo_s3 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.625_T518.6_D3590_s3.json
+2026-12-07 10:56:25 END E217_bB_r0625_wvo_s3
+2026-12-07 10:56:25 START E217_bB_r0625_wvo_s4 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.625_T518.6_D3590_s4.json
+2026-12-07 12:00:18 END E217_bB_r0625_wvo_s4
+2026-12-07 12:00:18 START E217_bB_r1_wvo_s3 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s3.json
+2026-12-07 13:04:11 END E217_bB_r1_wvo_s3
+2026-12-07 13:04:11 START E217_bB_r1_wvo_s4 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s4.json
+2026-12-07 14:08:05 END E217_bB_r1_wvo_s4
+2026-12-07 14:08:05 START E217_m2_r0625_wvo_s3 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.625_T518.6_D3590_s3.json
+2026-12-07 15:11:57 END E217_m2_r0625_wvo_s3
+2026-12-07 15:11:57 START E217_m2_r0625_wvo_s4 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.625_T518.6_D3590_s4.json
+2026-12-07 16:15:50 END E217_m2_r0625_wvo_s4
+2026-12-07 16:15:50 START E217_m2_r1_wvo_s3 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s3.json
+2026-12-07 17:19:43 END E217_m2_r1_wvo_s3
+2026-12-07 17:19:43 START E217_m2_r1_wvo_s4 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho1_T324.1_D3590_s4.json
+2026-12-07 18:23:36 END E217_m2_r1_wvo_s4
+2026-12-07 18:23:36 ALLDONE card2
+2026-12-09 20:21:00 開始 PID 1731702 輪數 7
+2026-12-09 20:21:00 取得 card2
+2026-12-09 20:21:00 START E217SMK_bB_wvo run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-09 20:30:00 煙霧 wvo bB 通過
+2026-12-09 20:30:00 START E217_bB_r05_wvo_s3 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s3.json
+2026-12-09 21:33:54 END E217_bB_r05_wvo_s3
+2026-12-09 21:33:54 START E217_bB_r05_wvo_s4 run_v3ewc.sh traj:wv8_eval_busyB_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s4.json
+2026-12-09 22:37:47 END E217_bB_r05_wvo_s4
+2026-12-09 22:37:47 START E217SMK_m2_wvo run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-09 22:46:47 煙霧 wvo m2 通過
+2026-12-09 22:46:47 START E217_m2_r05_wvo_s3 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s3.json
+2026-12-09 23:50:41 END E217_m2_r05_wvo_s3
+2026-12-09 23:50:41 START E217_m2_r05_wvo_s4 run_v3ewc.sh traj:wv8_eval_median2_main_c16_1203e_d200 ours3e MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2v8_sp_tdd2_c16.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s4.json
+2026-12-10 00:54:34 END E217_m2_r05_wvo_s4
+2026-12-10 00:54:34 START E217SMK_bB_cor run_v3ec.sh holdz:20 corunK MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_smoke_p198_T100_D300.json
+2026-12-10 01:03:40 煙霧 cor bB 通過
+2026-12-10 01:03:40 START E217_bB_r05_cor_s2 run_v3ec.sh holdz:20 corunK MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-10 02:07:40 END E217_bB_r05_cor_s2
+2026-12-10 02:07:40 START E217SMK_m2_cor run_v3ec.sh holdz:20 corunK MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_smoke_p198_T100_D300.json
+2026-12-10 02:16:45 煙霧 cor m2 通過
+2026-12-10 02:16:45 START E217_m2_r05_cor_s2 run_v3ec.sh holdz:20 corunK MICRO=1 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_Corun_orig_sp_tdd2_c16.json --ckey hold:20 --cbatch 288 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-10 03:20:44 END E217_m2_r05_cor_s2
+2026-12-10 03:20:44 START E217SMK_bB_yyr run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-10 03:29:42 煙霧 yyr bB 通過
+2026-12-10 03:29:42 START E217_bB_r05_yyr_s2 run_v3ec.sh traj:yyr_v3_eval_busyB_main_c16_1203e_lite_d1_e005 all MICRO=1 SCHED3=sched_eval_busyB_main_c16.txt CTLARGS= jobs_c16_f05_p217_rho0.5_T648.2_D3590_s2.json
+2026-12-10 04:33:34 END E217_bB_r05_yyr_s2
+2026-12-10 04:33:34 ALLDONE card2

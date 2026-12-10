@@ -1,0 +1,21 @@
+2026-12-05 13:40:01 開始 PID 641145 佇列：wv:r05 wv:r0625 wv:r075 wv:med m2:med m8:med
+2026-12-05 13:40:01 取得 card2
+2026-12-05 13:40:01 START P211SMK_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-05 13:48:59 煙霧 wv 通過
+2026-12-05 13:48:59 START P211_r05_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_c16_f05_p167_rho0.5_T648.2_D3590_s1.json
+2026-12-05 14:52:52 END P211_r05_wv
+2026-12-05 14:52:52 START P211_r0625_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_c16_f05_p167_rho0.625_T518.6_D3590_s1.json
+2026-12-05 15:56:45 END P211_r0625_wv
+2026-12-05 15:56:45 START P211_r075_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_c16_f05_p167_rho0.75_T432.1_D3590_s1.json
+2026-12-05 17:00:38 END P211_r075_wv
+2026-12-05 17:00:38 START P211_med_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-05 18:04:30 END P211_med_wv
+2026-12-05 18:04:30 START P212SMK_m2 run_v3ec.sh traj:st1_tune_median_main_c16_t1 ours3e MICRO=2 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16_m4.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-05 18:13:29 煙霧 m2 通過
+2026-12-05 18:13:29 START P212_med_m2 run_v3ec.sh traj:st1_tune_median_main_c16_t1 ours3e MICRO=2 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16_m4.json --rwin 1000 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-05 19:17:21 END P212_med_m2
+2026-12-05 19:17:21 START P212SMK_m8 run_v3ec.sh traj:st1_tune_median_main_c16_t1 ours3e MICRO=8 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16_m4.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-05 19:26:19 煙霧 m8 通過
+2026-12-05 19:26:19 START P212_med_m8 run_v3ec.sh traj:st1_tune_median_main_c16_t1 ours3e MICRO=8 CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16_m4.json --rwin 1000 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-05 20:30:12 END P212_med_m8
+2026-12-05 20:30:12 ALLDONE card2

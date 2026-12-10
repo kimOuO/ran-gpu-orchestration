@@ -1,0 +1,7 @@
+2026-12-10 09:56:27 開始 PID 2487860 輪數 1
+2026-12-10 09:56:27 取得 card1
+2026-12-10 09:56:27 START E227SMK_m2_ours run_v3ec.sh traj:st1_eval_median2_main_c16_1203e_t1 ours3e MICRO=4 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16_m4.json --rwin 1000 jobs_smoke_p198_T100_D300.json
+2026-12-10 10:05:25 煙霧 ours m2 通過
+2026-12-10 10:05:25 START E227_m2_r05_ours_s4 run_v3ec.sh traj:st1_eval_median2_main_c16_1203e_t1 ours3e MICRO=4 SCHED3=sched_eval_median2_main_c16.txt CTLARGS=--tab /home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/tab/tab_W2_sp_tdd2_c16_m4.json --rwin 1000 jobs_c16_f05_p217_rho0.5_T648.2_D3590_s4.json
+2026-12-10 11:09:18 END E227_m2_r05_ours_s4
+2026-12-10 11:09:18 ALLDONE card1

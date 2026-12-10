@@ -1,0 +1,7 @@
+2026-12-06 02:30:01 開始 PID 1464818 佇列：s1gcg:med
+2026-12-06 04:39:32 取得 card1
+2026-12-06 04:39:32 START P218SMK_s1gcg run_v3ec.sh traj:st1_tune_median_main_c16_t1 gpucoloF EUHP=0 MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_smoke_p198_T100_D300.json
+2026-12-06 04:48:30 煙霧 s1gcg 通過
+2026-12-06 04:48:30 START P218_med_s1gcg run_v3ec.sh traj:st1_tune_median_main_c16_t1 gpucoloF EUHP=0 MICRO=1 CTLARGS=--lref 75 --m -0.00459800 --ffu infer:46.5,beam:98.0,lstm64:23.6,qoe:83.9 jobs_c16_f05_p167_rho1_T324.1_D3590_s1.json
+2026-12-06 05:52:22 END P218_med_s1gcg
+2026-12-06 05:52:22 ALLDONE card1

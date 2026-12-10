@@ -1,0 +1,68 @@
+{
+ "cap_mb": 36394,
+ "est_mb": {
+  "beam": 2180,
+  "lstm64": 386,
+  "qoe": 392
+ },
+ "total_mb": 46068,
+ "reserved_mb": 570,
+ "shadow_infer_mb": 6656,
+ "phy_mb": 372,
+ "mps_server_mb": 28,
+ "infer_mb": 6656,
+ "infer_measured_mb": 5240,
+ "infer_source": "out/V2S1e_ours_snap_nvsmi.txt（推論行程 5240MiB）、out/V2S1e_ours_infer.json mempool",
+ "margin_mb": 2048,
+ "infer_old_b80_mb": 772,
+ "obs": {
+  "beam": [
+   1892,
+   2054,
+   2116,
+   2142,
+   2144,
+   2148,
+   2158,
+   2176,
+   2180
+  ],
+  "lstm64": [
+   368,
+   370,
+   372,
+   374,
+   386
+  ],
+  "qoe": [
+   368,
+   370,
+   372,
+   374,
+   392
+  ],
+  "infer_old_b80": [
+   772
+  ],
+  "phy": [
+   372
+  ],
+  "mps_server": [
+   28
+  ]
+ },
+ "sources": [
+  "SB_n27_a1_b_beam_smi.txt gpu0: [2176]",
+  "SB_n27_a1_b_beam_smi.txt gpu1: []",
+  "SB_n27_a1_b_lstm64_smi.txt gpu0: [368]",
+  "SB_n27_a1_b_lstm64_smi.txt gpu1: []",
+  "SB_n27_a1_b_qoe_smi.txt gpu0: [370]",
+  "SB_n27_a1_b_qoe_smi.txt gpu1: []",
+  "SB_n27_a24_b_smi.txt gpu0: beam 群 2176–2176、小群 368–370",
+  "SB_n27_b2_A_smi.txt gpu0: beam 群 2180–2180、小群 372–374",
+  "SB_n27_b2_A_smi.txt gpu1: beam 群 2176–2176、小群 368–370",
+  "WVF_T_o2_smi.txt gpu1: 逐一對應 jobs_FA",
+  "WVF_o_o2_smi.txt gpu1: 逐一對應 jobs_FA"
+ ],
+ "rule": "已載入作業的估計記憶體＋新作業估計 > cap_mb 時新作業等待；沒有任何作業載入時一律放行（避免死結）"
+}

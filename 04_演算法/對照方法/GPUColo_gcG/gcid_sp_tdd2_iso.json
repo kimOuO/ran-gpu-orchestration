@@ -1,0 +1,136 @@
+{
+ "m": -0.0045980043901716365,
+ "n": 60.3123081897554,
+ "r2_fit": 0.9416272903560146,
+ "r2_whitenoise": 0.9053330891876136,
+ "pass_r2": true,
+ "r2_min": 0.79,
+ "local_slope_ref": -0.008366310119628899,
+ "n_fixed": 150,
+ "n_wn": 95,
+ "m_negative": true,
+ "mean_by_s": {
+  "0": 60.79763473510742,
+  "200": 59.12437271118164,
+  "400": 58.202116088867186,
+  "600": 57.28192718505859,
+  "800": 56.63673812866211,
+  "1000": 56.037047119140624
+ },
+ "sd_by_s": {
+  "0": 0.18235960099394255,
+  "200": 0.18173676123898158,
+  "400": 0.19458484984270252,
+  "600": 0.17524936193442692,
+  "800": 0.1378066590283639,
+  "1000": 0.4523958931858065
+ },
+ "diag": {
+  "mean_by_s": {
+   "0": 60.79763473510742,
+   "200": 59.12437271118164,
+   "400": 58.202116088867186,
+   "600": 57.28192718505859,
+   "800": 56.63673812866211,
+   "1000": 56.037047119140624
+  },
+  "sd_by_s": {
+   "0": 0.18235960099394255,
+   "200": 0.18173676123898158,
+   "400": 0.19458484984270252,
+   "600": 0.17524936193442692,
+   "800": 0.1378066590283639,
+   "1000": 0.4523958931858065
+  },
+  "n_periods": 150,
+  "shape": {
+   "delta_lo": "0→200 ms",
+   "d_lat_lo_ms": -1.6732620239257798,
+   "delta_hi": "200→1000 ms",
+   "d_lat_hi_ms": -3.0873255920410188,
+   "slope_lo_ms_per_ms": -0.008366310119628899,
+   "slope_hi_ms_per_ms": -0.0038591569900512735,
+   "dead_zone": false,
+   "monotone_decreasing": true
+  },
+  "variance": {
+   "total_var_ms2": 2.6194283045950457,
+   "eta2_rest_categorical": 0.9771889413221662,
+   "r2_linear_rest": 0.9416272903560144,
+   "nonlinearity_gap": 0.035561650966151714,
+   "r2_phy_load_only": null,
+   "r2_rest_plus_phy": null,
+   "within_point_sd_mean_ms": 0.22068885437070396,
+   "inf_req_per_period_mean": 800.0,
+   "inf_req_per_period_cv": 0.0,
+   "phy_ncb_per_period_cv": 0.0,
+   "cross_run_corr_mean": 0.04005999289693509
+  },
+  "n_train_running": {
+   "mean": 3.0,
+   "min": 3,
+   "max": 3
+  },
+  "residuals": {
+   "rmse_fixed_ms": 0.3910282954689645,
+   "mean_residual_by_s": {
+    "0": 0.48532654535202313,
+    "200": -0.2683346005394276,
+    "400": -0.27099034481955725,
+    "600": -0.27157837059382045,
+    "800": 0.0028334510440186024,
+    "1000": 0.32274331955686475
+   },
+   "rmse_whitenoise_ms": 0.4474912911744637
+  }
+ },
+ "direction": "iso",
+ "runs": [
+  "GS2_iso_s0",
+  "GS2_iso_s200",
+  "GS2_iso_s400",
+  "GS2_iso_s600",
+  "GS2_iso_s800",
+  "GS2_iso_s1000",
+  "GS2_iso_wn"
+ ],
+ "builder": "gcid_fix_sp_tdd2 1.0 (12-01 P159 只用 stream；由 gcid_fix_tdd2 1.0 (11-30 P150；流程＝gcid_fix_v2 1.0))",
+ "built": "2026-12-01 11:52:53",
+ "skip_periods": 5,
+ "period_s": 4.0,
+ "usable": true,
+ "gate_reason": "通過",
+ "s_points": [
+  0,
+  200,
+  400,
+  600,
+  800,
+  1000
+ ],
+ "p_points": null,
+ "law": "l(k)=m·s(k)+n（Sec. V-A）；s、l 單位 ms",
+ "load": "固定推論 inf/tab_const_c16_s*.npz＋3 個訓練（jobs_gcid3_fix.json）＋實體層固定負載每槽 84 塊、TDD DDDSUUDDDD（每 5 ms 的 2000／2500 µs）；iso：traffic/sched_tabfix_f84_l32_tdd2.txt＋static:32；none：sched_tabfix_f84_l16_tdd2.txt（不保留，第 3 欄不用）",
+ "phy_fixed": {
+  "cb_per_slot": 84,
+  "level": 32,
+  "sched": "/home/mitlab/stress_test/kubeflow/standalone/results/slotgc_1121/v2/traffic/sched_tabfix_f84_l32_tdd2.txt",
+  "l1": "static:32",
+  "basis_cb": "調整段每秒碼塊數中位數 35,740÷400 槽／秒＝89（◐）",
+  "basis_level": "保留階 32＝調整段流量下 holdz:20 保留階的部署中位數：鑑別時 AI 可用 SM 與部署中位數一致（研究者 11-30）；負載本身只需 16（f128_l16 配對）"
+ },
+ "qsmap": "beam:5 lstm64:60 qoe:60",
+ "note_outer_wn": null,
+ "mps_priority": {
+  "phy": 0,
+  "infer": 0,
+  "train": 0
+ },
+ "stream_priority": {
+  "phy": -5,
+  "infer": -2,
+  "train": 0
+ },
+ "prio_scheme": "stream_only_P159",
+ "runner": "run_fix_sp_v2.sh"
+}

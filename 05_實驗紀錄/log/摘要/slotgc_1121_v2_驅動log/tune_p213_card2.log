@@ -1,0 +1,9 @@
+2026-12-05 20:30:12 開始 PID 1038624 佇列：wv:f10 wv:f20
+2026-12-05 20:30:12 取得 card2
+2026-12-05 20:30:12 START P213SMK_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_smoke_p198_T100_D300.json
+2026-12-05 20:39:10 煙霧 wv 通過
+2026-12-05 20:39:10 START P213_f10_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_c16_f10_p213_rho1_T644.4_D3590_s1.json
+2026-12-05 21:43:03 END P213_f10_wv
+2026-12-05 21:43:03 START P213_f20_wv run_v3ewc.sh traj:wv8_tune_median_main_c16_p172_d60 all MICRO=1 CTLARGS= jobs_c16_f20_p213_rho1_T1250.9_D3590_s1.json
+2026-12-05 22:46:56 END P213_f20_wv
+2026-12-05 22:46:56 ALLDONE card2

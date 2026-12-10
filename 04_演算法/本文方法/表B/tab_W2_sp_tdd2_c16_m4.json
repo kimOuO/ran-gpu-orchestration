@@ -1,0 +1,345 @@
+{
+ "beam": {
+  "16": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 2,
+   "432": 1,
+   "512": 1
+  },
+  "24": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 2,
+   "432": 1,
+   "512": 1
+  },
+  "32": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  },
+  "48": {
+   "160": 16,
+   "224": 16,
+   "288": 15,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  },
+  "64": {
+   "160": 13,
+   "224": 1,
+   "288": 1,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  }
+ },
+ "lstm64": {
+  "16": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 16,
+   "432": 11,
+   "512": 1
+  },
+  "24": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 16,
+   "432": 3,
+   "512": 1
+  },
+  "32": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 16,
+   "432": 1,
+   "512": 1
+  },
+  "48": {
+   "160": 16,
+   "224": 16,
+   "288": 16,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  },
+  "64": {
+   "160": 16,
+   "224": 1,
+   "288": 1,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  }
+ },
+ "qoe": {
+  "16": {
+   "160": 9,
+   "224": 6,
+   "288": 4,
+   "368": 2,
+   "432": 1,
+   "512": 1
+  },
+  "24": {
+   "160": 9,
+   "224": 6,
+   "288": 4,
+   "368": 2,
+   "432": 1,
+   "512": 1
+  },
+  "32": {
+   "160": 9,
+   "224": 6,
+   "288": 4,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  },
+  "48": {
+   "160": 9,
+   "224": 5,
+   "288": 2,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  },
+  "64": {
+   "160": 6,
+   "224": 1,
+   "288": 1,
+   "368": 1,
+   "432": 1,
+   "512": 1
+  }
+ },
+ "_meta": {
+  "key": "req_per_period",
+  "c": 16,
+  "seg": "any",
+  "kind": "tab_W2",
+  "direction": "iso",
+  "keys": [
+   160,
+   224,
+   288,
+   368,
+   432,
+   512
+  ],
+  "loads": [
+   {
+    "cb": 128,
+    "L": 16
+   },
+   {
+    "cb": 240,
+    "L": 24
+   },
+   {
+    "cb": 320,
+    "L": 32
+   },
+   {
+    "cb": 512,
+    "L": 48
+   },
+   {
+    "cb": 640,
+    "L": 64
+   }
+  ],
+  "criterion": "推論 miss_ratio ≤ 1% 且無 JOBMISSING",
+  "zero_as_one": true,
+  "models": [
+   "beam",
+   "lstm64",
+   "qoe"
+  ],
+  "probe_s": 60.0,
+  "mps_priority": {
+   "phy": 0,
+   "infer": 0,
+   "train": 0
+  },
+  "serve": "conc",
+  "pick": "batch",
+  "syncmode": "block",
+  "gpu": "見 beam_src（兩卡分攤）",
+  "built": "2026-12-04 01:27:06",
+  "builder": "probe_p199_v1.py B＋probe_p199d_v1.py（P199，tabprobe_sp_tdd2_mb.sh）",
+  "raw": "tab/tab_W2_sp_tdd2_c16_m4_raw.json",
+  "n_probe": 106,
+  "simulated": false,
+  "borderline_rule": "P119：推論超時率 ∈ [0.3%, 3%] → 同一點再量 180 秒並取代",
+  "p119_stats": "見 out/P199B_sum_probes.jsonl、out/P199D?_sum_probes.jsonl",
+  "cache_from": "",
+  "note": "beam 30 格在 MICRO=4 下重量（每格獨立搜尋，不用相鄰格上界）；lstm64／qoe 沿用原表（m＝1）。固定負載，不讀任何流量段",
+  "stream_priority": {
+   "phy": -5,
+   "infer": -2,
+   "train": 0
+  },
+  "prio_scheme": "stream_only_P159",
+  "tdd": "DDDSUUDDDD",
+  "loads_files": [
+   "sched_tabfix_f128_l16_tdd2.txt",
+   "sched_tabfix_f240_l24_tdd2.txt",
+   "sched_tabfix_f320_l32_tdd2.txt",
+   "sched_tabfix_f512_l48_tdd2.txt",
+   "sched_tabfix_f640_l64_tdd2.txt"
+  ],
+  "micro": {
+   "beam": 4,
+   "lstm64": 1,
+   "qoe": 1
+  },
+  "beam_src": {
+   "beam|16|288": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199B"
+   },
+   "beam|16|368": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199B"
+   },
+   "beam|32|288": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199B"
+   },
+   "beam|48|224": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199B"
+   },
+   "beam|48|288": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199B"
+   },
+   "beam|64|160": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199B"
+   },
+   "beam|32|432": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|16|224": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|16|432": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|32|368": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|64|224": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|16|160": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|32|224": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|64|368": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|64|288": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|24|288": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|24|432": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|64|432": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|32|512": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|64|512": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|48|432": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|24|368": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|24|160": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|48|368": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|16|512": {
+    "gpu": "GPU-e9fe16dd-bd26-a8d1-6950-f0eac2e1dd84",
+    "src": "P199D"
+   },
+   "beam|32|160": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|24|224": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|48|160": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|24|512": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   },
+   "beam|48|512": {
+    "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+    "src": "P199D"
+   }
+  },
+  "base_table": "tab/tab_W2_sp_tdd2_c16.json",
+  "base_meta": {
+   "gpu": "GPU-29ffee3e-bee4-e341-917a-fe7e43e977af",
+   "built": "2026-12-01 17:44:29",
+   "builder": "tabbuild_sp_tdd2 1.0 (12-01 P159 只用 stream；由 tabbuild_tdd2 1.0；邏輯＝tabbuild_v2 1.3 (11-29 P119＋P124＋P126))",
+   "n_probe": 126,
+   "p119_stats": {
+    "measured60": 126,
+    "cached": 0,
+    "remeasured180": 20,
+    "cached180": 0
+   }
+  }
+ }
+}
